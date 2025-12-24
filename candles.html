@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة الشموع</title>
+    <!-- ربط الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="candles.css">
+</head>
+
+<body>
+
+    <!-- ================= الهيرو ================= -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>شموع عطرية بلمسة دفء</h1>
+            <p>مرحبا بكم في عالم الشموع العطرية، روائح هادئة تضيف راحة وجمال لكل مكان</p>
+        </div>
+    </section>
+
+    <!-- ================= عنوان القسم ================= -->
+    <section class="divider">
+        <h2>شموعنا المميزة</h2>
+        <p class="tags">🌿 طبيعية • 🕯 يدوية • ✨ تدوم طويلًا</p>
+        <hr>
+    </section>
+
+    <!-- ================= FILTER BUTTONS ================= -->
+    <section class="filters">
+        <div class="filters-container">
+            <div class="filter-group">
+                <span>المناسبة:</span>
+                <button onclick="filterCategory('all')">الكل</button>
+                <button onclick="filterCategory('relax')">استرخاء</button>
+                <button onclick="filterCategory('gift')">هدايا</button>
+                <button onclick="filterCategory('winter')">شتوي</button>
+                <button onclick="filterCategory('romantic')">رومانسي</button>
+            </div>
+            <div class="filter-group">
+                <span>التقييم:</span>
+                <button onclick="filterRating(4)">⭐️⭐️⭐️⭐️+</button>
+                <button onclick="filterRating(5)">⭐️⭐️⭐️⭐️⭐️</button>
+                <button onclick="filterRating(0)">الكل</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= المنتجات ================= -->
+    <section class="products">
+
+        <!-- شمعة فانيليا -->
+        <div class="card" data-category="romantic" data-rating="5">
+            <span class="discount">خصم 20%</span>
+            <img src="photo_1_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة فانيليا </h3>
+            <div class="price">
+                <span class="old-price">30 د.ل</span>
+                <span class="new-price">24 د.ل</span>
+            </div>
+            <p class="desc">تمنحك احساسا بالراحة</p>
+        </div>
+
+        <!-- شمعة لافندر -->
+        <div class="card" data-category="relax" data-rating="5">
+            <img src="photo_2_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة لافندر المسائي</h3>
+            <div class="price"><span class="new-price">30 د.ل</span></div>
+            <p class="desc">يساعد على الارتخاء و الهدوء</p>
+        </div>
+
+        <!-- شمعة الورد -->
+        <div class="card" data-category="romantic" data-rating="4">
+            <span class="discount">خصم 10%</span>
+            <img src="photo_3_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة الورد </h3>
+            <div class="price">
+                <span class="old-price">20 د.ل</span>
+                <span class="new-price">18 د.ل</span>
+            </div>
+            <p class="desc">عطر الورد الفواح يضيف لمسة رومنسيه</p>
+        </div>
+
+        <!-- شمعة قرفة -->
+        <div class="card" data-category="winter" data-rating="3">
+            <img src="photo_4_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★☆☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة قرفة</h3>
+            <div class="price"><span class="new-price">28 د.ل</span></div>
+            <p class="desc">رائحة شتوية تعطي شغور بالدفء</p>
+        </div>
+        <!-- شمعة الياسمين -->
+        <div class="card" data-category="romantic" data-rating="4">
+            <img src="photo_5_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة الياسمين الليلي</h3>
+            <div class="price"><span class="new-price">26 د.ل</span></div>
+            <p class="desc">رائحة رومنسيه و هادئه</p>
+        </div>
+
+        <!-- شمعة خشب الصندل -->
+        <div class="card" data-category="winter" data-rating="3">
+            <img src="photo_6_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★☆☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة خشب الصندل </h3>
+            <div class="price"><span class="new-price">25 د.ل</span></div>
+            <p class="desc">عبير خشب الصندل الدافئ </p>
+        </div>
+
+        <!-- شمعة البابلز -->
+        <div class="card" data-category="relax" data-rating="5">
+            <span class="discount">خصم 25%</span>
+            <img src="photo_7_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة البابلز</h3>
+            <div class="price">
+                <span class="old-price">30 د.ل</span>
+                <span class="new-price">22 د.ل</span>
+            </div>
+            <p class="desc">رائحة منعشه وفواحه</p>
+        </div>
+
+        <!-- شموع كلاسيكية -->
+        <div class="card" data-category="relax" data-rating="4">
+            <img src="photo_8_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شموع كلاسكية</h3>
+            <div class="price"><span class="new-price">34 د.ل</span></div>
+            <p class="desc">رائحة منعشة تعطي احساسا بالاسترخاء</p>
+        </div>
+
+        <!-- شمعة صدفة البحر -->
+        <div class="card" data-category="relax" data-rating="5">
+            <span class="discount">خصم 30%</span>
+            <img src="photo_9_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة صدفة البحر</h3>
+            <div class="price">
+                <span class="old-price">50 د.ل</span>
+                <span class="new-price">35 د.ل</span>
+            </div>
+            <p class="desc">رائحه منعشه وهادئه</p>
+        </div>
+
+        <!-- شمعة قهوة ساخنة -->
+        <div class="card" data-category="winter" data-rating="3">
+            <img src="photo_10_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★☆☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>شمعة قهوة الساخنه</h3>
+            <div class="price"><span class="new-price">31 د.ل</span></div>
+            <p class="desc">عطر البن يخلق جوا مريحا</p>
+        </div>
+
+        <!-- باكيج شموع بسيط -->
+        <div class="card" data-category="gift" data-rating="4">
+            <img src="Simplecandles.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>باكيج شموع بسيط</h3>
+            <div class="price"><span class="new-price">45 د.ل</span></div>
+            <p class="desc">شموع بسيطة برائحة الورد</p>
+        </div>
+        <!-- هدية شموع فخم -->
+        <div class="card" data-category="gift" data-rating="5">
+            <img src="photo_12_2025-12-24_14-52-20.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>هديه شموع فخم</h3>
+            <div class="price"><span class="new-price">65 د.ل</span></div>
+            <p class="desc">شموع بروائح فخمه</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-right">
+            <p>© 2025 La luna.ly — Libyan Handmade</p>
+        </div>
+        <div class="footer-left">
+            <a href="index.html" class="logo">
+                <img src="photo_2025-12-22_21-56-31-removebg-preview.png" alt="لوغو الموقع">
+            </a>
+        </div>
+    </footer>
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        function filterCategory(category) {
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function filterRating(rating) {
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                const cardRating = Number(card.dataset.rating);
+                if (rating === 0 || cardRating >= rating) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+</body>
+
+</html>

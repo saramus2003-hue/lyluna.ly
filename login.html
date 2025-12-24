@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Cairo', sans-serif;
+  background: #f4e3dc;
+  margin: 0;
+  padding: 0;
+}
+
+/* الكارد */
+.card {
+  max-width: 360px; /* مناسب للمودال */
+  margin: 20px auto;
+  background: #fff7f3;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+}
+
+/* العنوان */
+.card h1 {
+  font-size: 22px;
+  margin-bottom: 6px;
+  color: #333;
+  text-align: center;
+}
+
+.lead {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+/* الحقول الفردية */
+.field {
+  margin-bottom: 12px; /* مسافة بين الحقول */
+  display: flex;
+  flex-direction: column;
+}
+
+/* اللابل */
+label {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #444;
+}
+
+/* الحقول */
+input {
+  padding: 9px 10px;
+  border: 1.5px solid #d8c3b8;
+  border-radius: 7px;
+  font-size: 13px;
+  transition: all 0.25s ease-in-out;
+}
+
+input:focus {
+  border-color: #ba8f7d;
+  outline: none;
+  box-shadow: 0 0 5px rgba(186,143,125,0.35);
+  background: #fff3f0;
+}
+
+/* زر تسجيل الدخول */
+button {
+  width: 100%;
+  padding: 11px;
+  border-radius: 8px;
+  border: none;
+  background: #f4e3dc;
+  color: #675d57;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all 0.25s ease-in-out;
+}
+
+button:hover {
+  background: #ead6cc;
+  transform: translateY(-1px);
+}
+
+/* التحويل */
+.switch {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.switch a {
+  color: #6c4f3f;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* responsive */
+@media screen and (max-width: 400px){
+  .card {
+    padding: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+  <h1>تسجيل الدخول</h1>
+  <p class="lead">ادخل البريد الإلكتروني أو رقم الهاتف وكلمة المرور</p>
+
+  <form>
+    <!-- البريد الإلكتروني أو الهاتف -->
+    <div class="field">
+      <label>البريد الإلكتروني أو رقم الهاتف</label>
+      <input type="text" placeholder="example@email.com أو 09xxxxxxxx" required>
+    </div>
+
+    <!-- كلمة المرور -->
+    <div class="field">
+      <label>كلمة المرور</label>
+      <input type="password" placeholder="●●●●●●●●" required>
+    </div>
+
+    <button type="submit">تسجيل الدخول</button>
+  </form>
+
+  <div class="switch">
+    ليس لديك حساب؟
+    <a href="#" id="goSignup">إنشاء حساب</a>
+  </div>
+</main>
+
+<script>
+document.getElementById("goSignup").onclick = function(e){
+  e.preventDefault();
+  // تحميل صفحة إنشاء الحساب داخل نفس المودال
+  window.parent.loadPage("sigin.html");
+}
+</script>
+
+</body>
+</html>

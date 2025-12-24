@@ -1,0 +1,298 @@
+/* ===== BODY & HTML ===== */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Cairo', sans-serif;
+}
+
+/* ===== NAV BAR ===== */
+.site-header {
+    display: flex;
+    justify-content: space-between; /* اللوجو على اليسار والروابط على اليمين */
+    align-items: center;
+    padding: 15px 40px;
+    background-color: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(4px);
+    position: relative;
+    z-index: 10;
+}
+/* الخط للعناوين الكبيرة */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Amiri', serif;
+    font-weight: 700; /* تأكد من الوزن */
+}
+/* اللوجو يبقى على اليسار */
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #8f6f3f7e;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    letter-spacing: 1px;
+}
+
+/* روابط الهيدر على اليمين */
+.container-nav-rowleft {
+    display: flex;
+    gap: 25px;
+}
+
+/* روابط الهيدر */
+.container-nav-rowleft a {
+    text-decoration: none;
+    color:#8f6f3f7e;
+    font-weight: 600;
+    font-size: 17px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* عند المرور بالماوس */
+.container-nav-rowleft a:hover {
+    color: #fff; /* تغيير لون الخط */
+    background-color: #8f6f3f; /* لون خلفية عند Hover */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* الظل */
+    transform: translateY(-2px); /* حركة صغيرة للأعلى */
+}
+
+/* ===== BACKGROUND SECTION ===== */
+.all{
+    background: url("photo_2025-11-30_11-41-02.jpg") no-repeat center center/cover;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+/* ===== HERO TEXT ===== */
+.hero{
+    display: grid;
+    place-content: center;
+    text-align: center;
+    margin-top: 180px;
+    z-index: 5;
+    color: white;
+}
+
+.hero-title{
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.hero-dis{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* تعديل زر تسجيل الدخول */
+/* تعديل زر تسجيل الدخول */
+.btn-login {
+    padding: 10px 25px;
+    background-color: transparent; /* بدون خلفية */
+    border: 1px solid rgba(255,255,255,0.5); /* بوردر بسيط جدا */
+    border-radius: 6px; /* زاوية مدورة */
+    cursor: pointer;
+    font-size: 16px;
+    color: white; /* لون الخط أبيض */
+    transition: 0.3s;
+}
+
+/* تأثير Hover */
+.btn-login:hover {
+    background-color: rgba(255,255,255,0.2); /* ظل خفيف عند hover */
+    border-color: white; /* يزيد وضوح البوردر عند hover */
+    color: white;
+}
+
+
+/* ===== FOOTER ===== */
+.site-footer{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    color: white;
+    background: none;
+    z-index: 10;
+}
+
+/* أيقونات الفوتر */
+.container-footer-gridleft {
+    display: flex; /* لترتيب الأيقونات أفقياً */
+    gap: 35px; /* مسافة أكبر بين الأيقونات */
+}
+
+.container-footer-gridleft a {
+    color: white;
+    font-size: 22px;
+    display: inline-block;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* عند Hover */
+.container-footer-gridleft a:hover {
+    transform: scale(1.5); /* تكبير أكبر عند Hover */
+    color: #f2e1d8; /* يمكن تغييره حسب الرغبة */
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 9999;
+}
+
+.modal-content {
+    background: #fff;
+    width: 400px;
+    max-width: 90%;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10% auto;
+    text-align: center;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 26px;
+    cursor: pointer;
+}
+.all {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 2s ease-in-out;
+}
+
+/* حركة الموجة الخفيفة */
+.all::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -20%;
+    width: 140%;
+    height: 100%;
+    background: inherit;
+    background-size: cover;
+    animation: wave 30s linear infinite;
+    z-index: -1;
+    opacity: 0.3; /* خفيف باش يعطي إحساس حركة */
+}
+
+@keyframes wave {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(-5%); }
+    100% { transform: translateX(0); }
+}
+/* ===================== */
+/* ===== RESPONSIVE ===== */
+/* ===================== */
+
+/* شاشات متوسطة (تابلت) */
+@media (max-width: 1024px) {
+    .hero {
+        margin-top: 140px;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-dis {
+        font-size: 16px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .container-nav-rowleft a {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+}
+
+/* تابلت صغير / موبايل كبير */
+@media (max-width: 768px) {
+    .site-header {
+        padding: 12px 20px;
+    }
+
+    .container-nav-rowleft {
+        gap: 15px;
+    }
+
+    .hero {
+        margin-top: 110px;
+        padding: 0 15px;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-dis {
+        font-size: 14px;
+    }
+
+    .btn-login {
+        font-size: 14px;
+        padding: 8px 20px;
+    }
+
+    .site-footer {
+        padding: 15px 20px;
+    }
+}
+
+/* موبايل */
+@media (max-width: 480px) {
+    .site-header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 15px;
+    }
+
+    .container-nav-rowleft {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero {
+        margin-top: 90px;
+    }
+
+    .hero-title {
+        font-size: 26px;
+    }
+
+    .hero-dis {
+        font-size: 13px;
+    }
+
+    .btn-login {
+        font-size: 13px;
+        padding: 7px 18px;
+    }
+
+    .container-footer-gridleft {
+        gap: 20px;
+    }
+
+    .container-footer-gridleft a {
+        font-size: 18px;
+    }
+}

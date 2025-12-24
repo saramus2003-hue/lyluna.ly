@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة التحف</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="concrete.css">
+</head>
+
+<body>
+
+    <!-- ================= الهيرو ================= -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>تحف انيقة و عصرية</h1>
+            <p>قطع قوية و انيقة صنعت يدويا لكي تضيف الجمال الى منزلك </p>
+        </div>
+    </section>
+
+    <!-- ================= عنوان القسم ================= -->
+    <section class="divider">
+        <h2>تحفنا المميزة</h2>
+        <p class="tags">قطع قوية✨ • صناعة يدوية • ✨ اشكال جميلة✨</p>
+        <hr>
+    </section>
+
+    <!-- ================= FILTER BUTTONS ================= -->
+    <section class="filters">
+        <div class="filters-container"> <!-- مربع واحد لكل الفلاتر -->
+            <div class="filter-group">
+                <span>الاستخدام:</span>
+                <button onclick="filterCategory('all')">الكل</button>
+                <button onclick="filterCategory('home_items')">تحف منزلية</button>
+                <button onclick="filterCategory('gift')">هدايا</button>
+
+            </div>
+
+            <div class="filter-group">
+                <span>التقييم:</span>
+                <button onclick="filterRating(4)">⭐️⭐️⭐️⭐️+</button>
+                <button onclick="filterRating(5)">⭐️⭐️⭐️⭐️⭐️</button>
+                <button onclick="filterRating(0)">الكل</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= المنتجات ================= -->
+    <section class="products">
+
+        <!-- 12 كارت -->
+        <div class="card" data-category="" data-rating="4">
+            <span class="discount">خصم 20%</span>
+            <img src="photo_1_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>كوستر الدائري</h3>
+            <div class="price">
+                <span class="old-price">30 د.ل</span>
+                <span class="new-price">24 د.ل</span>
+            </div>
+            <p class="desc">مناسبة لوضع ادوات مكياج</p>
+        </div>
+
+        <div class="card" data-category="" data-rating="3">
+            <img src="photo_2_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>صنية دائرية</h3>
+            <div class="price"><span class="new-price">30 د.ل</span></div>
+            <p class="desc">تستحدم لتنظيم العطور بشكل انيق</p>
+        </div>
+
+        <div class="card" data-category="home_items" data-rating="4">
+
+            <img src="photo_3_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>فازة الدونت</h3>
+            <div class="price">
+
+                <span class="new-price">18 د.ل</span>
+            </div>
+            <p class="desc">فازة كونكريت بتصميم عصري انيق</p>
+        </div>
+        <div class="card" data-category="" data-rating="3">
+            <img src="photo_4_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★☆☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>كوستر البيضاوي</h3>
+            <div class="price"><span class="new-price">28 د.ل</span></div>
+            <p class="desc">تستخدم لترتيب منتجات العناية بالبشرة</p>
+        </div>
+
+
+        <div class="card" data-category="home_items" data-rating="4">
+            <img src="photo_5_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>فازة كلاسيكية</h3>
+            <div class="price"><span class="new-price">26 د.ل</span></div>
+            <p class="desc">تضيف طابع عصري وبسيط</p>
+        </div>
+
+        <div class="card" data-category="home_items" data-rating="3">
+            <img src="photo_6_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★☆☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>حاملة الشموع</h3>
+            <div class="price"><span class="new-price">25 د.ل</span></div>
+            <p class="desc">تستخدم كقاعدة انيقة للشموع </p>
+        </div>
+
+        <div class="card" data-category="home_items" data-rating="5">
+            <span class="discount">خصم 30%</span>
+            <img src="photo_7_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>مجموعة تحف فخمة</h3>
+            <div class="price">
+                <span class="old-price">30 د.ل</span>
+                <span class="new-price">20 د.ل</span>
+            </div>
+            <p class="desc">يستخدم كديكور للصالون</p>
+        </div>
+
+        <div class="card" data-category="" data-rating="4">
+            <span class="discount">خصم 50%</span>
+            <img src="photo_8_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>صنية الصدفة</h3>
+            <div class="price">
+                <span class="old-price">30 د.ل</span><span class="new-price">15 د.ل</span>
+            </div>
+            <p class="desc">مناسبة لوضع الاكسسورات فيها</p>
+        </div>
+
+        <div class="card" data-category="" data-rating="5">
+            <span class="discount">خصم 30%</span>
+            <img src="photo_9_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>حاملة الفرش</h3>
+            <div class="price">
+                <span class="old-price">35 د.ل</span>
+                <span class="new-price">20 د.ل</span>
+            </div>
+            <p class="desc">تستخدم لحمل فرش المكياج</p>
+        </div>
+
+        <div class="card" data-category="gift" data-rating="3">
+            <img src="photo_10_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★☆☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>باكيج تحف متنوعة</h3>
+            <div class="price"><span class="new-price">31 د.ل</span></div>
+            <p class="desc">مناسب كهدية للاصدقاء</p>
+        </div>
+
+        <div class="card" data-category="gift" data-rating="4">
+            <img src="photo_11_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★☆</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>باكيج كلاسيكي</h3>
+            <div class="price"><span class="new-price">45 د.ل</span></div>
+            <p class="desc"> مناسب كهدية لاحبابك</p>
+        </div>
+        <div class="card" data-category="gift" data-rating="5">
+            <span class="discount">خصم 70%</span>
+            <img src="photo_12_2025-12-24_15-24-59.jpg" alt="">
+            <div class="card-actions">
+                <div class="stars">★★★★★</div>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <h3>باكيج البيت العصري</h3>
+            <div class="price"><span class="old-price">65 د.ل</span><span class="new-price">20 د.ل</span></div>
+            <p class="desc">يستخدم لديكور البيوت الحديثة</p>
+        </div>
+
+    </section>
+    <footer class="footer">
+        <div class="footer-right">
+            <p>© 2025 La luna.ly — Libyan Handmade</p>
+        </div>
+        <div class="footer-left">
+            <a href="index.html" class="logo">
+                <img src="photo_2025-12-22_21-56-31-removebg-preview.png" alt="لوغو الموقع">
+            </a>
+        </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT للتصفية ================= -->
+    <script>
+        function filterCategory(category) {
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function filterRating(rating) {
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                const cardRating = Number(card.dataset.rating);
+                if (rating === 0 || cardRating >= rating) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            }
+            );
+
+        }
+    </script>
+
+
+
+</body>
+
+</html>

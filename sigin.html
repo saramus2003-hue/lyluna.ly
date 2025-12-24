@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إنشاء حساب</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ===== BODY ===== */
+body {
+  background: #f4e3dc;
+  margin: 0;
+  padding: 0;
+  font-family: 'Cairo', sans-serif;
+}
+
+/* الخط للعناوين الكبيرة */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Amiri', serif;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+/* ===== CARD ===== */
+.card {
+  max-width: 320px; /* حجم أصغر */
+  margin: 15px auto;
+  background: #fff7f3;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+/* العنوان */
+.card h1 {
+  font-size: 18px;
+  color: #333;
+  text-align: center;
+}
+
+.lead {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+/* صف الأسماء */
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* الحقول الفردية */
+.field {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* اللابل */
+label {
+  font-size: 12px;
+  margin-bottom: 3px;
+  color: #444;
+}
+
+/* الحقول */
+input {
+  padding: 7px 8px;
+  border: 1.3px solid #d8c3b8;
+  border-radius: 6px;
+  font-size: 12px;
+  transition: all 0.25s ease-in-out;
+}
+
+input:focus {
+  border-color: #ba8f7d;
+  outline: none;
+  box-shadow: 0 0 4px rgba(186,143,125,0.35);
+  background: #fff3f0;
+}
+
+/* زر الإنشاء */
+button {
+  width: 100%;
+  padding: 9px;
+  border-radius: 7px;
+  border: none;
+  background: #f4e3dc;
+  color: #675d57;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: all 0.25s ease-in-out;
+}
+
+button:hover {
+  background: #ead6cc;
+  transform: translateY(-1px);
+}
+
+/* التحويل */
+.switch {
+  text-align: center;
+  margin-top: 8px;
+  font-size: 11px;
+}
+
+.switch a {
+  color: #6c4f3f;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 400px){
+  .row {
+    flex-direction: column;
+  }
+  .card {
+    padding: 14px;
+  }
+  .card h1 {
+    font-size: 17px;
+  }
+  .lead {
+    font-size: 11px;
+  }
+  label {
+    font-size: 11px;
+  }
+  input {
+    font-size: 11px;
+    padding: 6px 7px;
+  }
+  button {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .switch {
+    font-size: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+  <h1>إنشاء حساب</h1>
+  <p class="lead">املأ البيانات لإنشاء حساب جديد</p>
+
+  <form>
+    <!-- الاسم الأول واسم العائلة -->
+    <div class="row">
+      <div class="col field">
+        <label>الاسم الأول</label>
+        <input type="text" placeholder="أدخل اسمك الأول" required>
+      </div>
+      <div class="col field">
+        <label>اسم العائلة</label>
+        <input type="text" placeholder="أدخل اسم العائلة" required>
+      </div>
+    </div>
+
+    <!-- البريد الإلكتروني -->
+    <div class="field">
+      <label>البريد الإلكتروني</label>
+      <input type="email" placeholder="example@email.com" required>
+    </div>
+
+    <!-- رقم الهاتف -->
+    <div class="field">
+      <label>رقم الهاتف</label>
+      <input type="tel" placeholder="09xxxxxxxx" required>
+    </div>
+
+    <!-- كلمة المرور -->
+    <div class="field">
+      <label>كلمة المرور</label>
+      <input type="password" placeholder="●●●●●●●●" required>
+    </div>
+
+    <!-- تأكيد كلمة المرور -->
+    <div class="field">
+      <label>تأكيد كلمة المرور</label>
+      <input type="password" placeholder="●●●●●●●●" required>
+    </div>
+
+    <button type="submit">إنشاء حساب</button>
+  </form>
+
+  <div class="switch">
+    لديك حساب؟
+    <a href="#" id="goLogin">تسجيل الدخول</a>
+  </div>
+</main>
+
+</body>
+</html>
